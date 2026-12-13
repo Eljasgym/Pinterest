@@ -31,6 +31,10 @@ BG = {
     "sand":      {"farbe": "#E7D3BE", "text": "#4A1832", "akzent": "#5C1E3E", "fein": "#7A5A50",
                   "ebene": "radial-gradient(circle at 50% 100%, #F1E4D5 0 38%, transparent 38.2%)",
                   "schatten": "rgba(120,80,50,.12)"},
+    # KW 50: Puderrosa mit weichem Satin-Schimmer
+    "puder":     {"farbe": "#EBD9D8", "text": "#4A1832", "akzent": "#5C1E3E", "fein": "#83606A",
+                  "ebene": "radial-gradient(ellipse 85% 55% at 20% 8%, rgba(255,247,245,.75), transparent 65%), linear-gradient(152deg, transparent 0 55%, rgba(255,245,243,.55) 62%, transparent 72%), radial-gradient(ellipse 70% 40% at 85% 95%, rgba(176,120,140,.18), transparent 70%)",
+                  "schatten": "rgba(110,60,75,.12)"},
 }
 
 CSS = """
